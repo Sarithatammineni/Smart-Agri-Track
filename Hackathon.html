@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Smart Agri Track 🌱</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #eafaea;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      text-align: center;
+      font-size: 2em;
+      font-weight: bold;
+      padding: 20px;
+      color: #2e7d32;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 30px auto;
+      background: #fff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    label {
+      display: block;
+      margin: 12px 0 6px;
+      font-weight: bold;
+    }
+
+    select, input, textarea, button {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 14px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    button {
+      background-color: #2e7d32;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #1b5e20;
+    }
+
+    #result {
+      margin-top: 20px;
+      padding: 15px;
+      background: #f1f8e9;
+      border-left: 5px solid #2e7d32;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+
+    /* Chatbot styles */
+    .chatbot-button {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+    }
+
+    .chatbot-button img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    .chatbot-box {
+      display: none;
+      position: fixed;
+      bottom: 90px;
+      right: 20px;
+      width: 300px;
+      max-height: 400px;
+      background: #fff;
+      border: 1px solid #ccc;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .chat-header {
+      background: #2e7d32;
+      color: white;
+      padding: 10px;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    .chat-messages {
+      flex: 1;
+      padding: 10px;
+      overflow-y: auto;
+      font-size: 14px;
+    }
+
+    .chat-input {
+      display: flex;
+      border-top: 1px solid #ccc;
+    }
+
+    .chat-input input {
+      flex: 1;
+      padding: 10px;
+      border: none;
+      outline: none;
+    }
+
+    .chat-input button {
+      background: #2e7d32;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <header>Smart Agri Track 🌱</header>
+  <div class="container">
+    <label for="soil">Soil Type:</label>
+    <select id="soil">
+      <option value="sandy">Sandy</option>
+      <option value="clay">Clay</option>
+      <option value="loamy">Loamy</option>
+      <option value="silty">Silty</option>
+      <option value="peaty">Peaty</option>
+      <option value="chalky">Chalky</option>
+      <option value="saline">Saline</option>
+      <option value="red">Red Soil</option>
+      <option value="black">Black Soil</option>
+      <option value="alluvial">Alluvial</option>
+    </select>
+
+    <label for="water">Water Availability:</label>
+    <select id="water">
+      <option value="low">Low</option>
+      <option value="medium">Medium</option>
+      <option value="high">High</option>
+    </select>
+
+    <label for="rainfall">Rainfall Recorded (mm):</label>
+    <input type="number" id="rainfall" />
+
+    <label for="temp">Temperature (°C):</label>
+    <input type="number" id="temp" />
+
+    <label for="history">Past Crop History:</label>
+    <textarea id="history"></textarea>
+
+    <button onclick="recommendCrop()">Recommend Crop</button>
+    <div id="result"></div>
+  </div>
+
+  <!-- Chatbot -->
+  <button class="chatbot-button" onclick="toggleChat()">
+    <img src="https://cdn-icons-png.flaticon.com/512/4712/4712109.png" alt="Chatbot Assistant"/>
+  </button>
+
+  <div class="chatbot-box" id="chatbot">
+    <div class="chat-header">Agri Assistant 🌱</div>
+    <div class="chat-messages" id="chat-messages"></div>
+    <div class="chat-input">
+      <input type="text" id="chat-input" placeholder="Ask about crops or soil..." />
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+
+  <script>
+    function recommendCrop() {
+      const soil = document.getElementById("soil").value;
+      const water = document.getElementById("water").value;
+      const rainfall = parseInt(document.getElementById("rainfall").value);
+      const temp = parseInt(document.getElementById("temp").value);
+
+      let crop = "Wheat";
+
+      if (soil === "sandy" && water === "low") crop = "Millets";
+      else if (soil === "clay" && water === "high") crop = "Rice";
+      else if (soil === "loamy") crop = "Wheat or Maize";
+      else if (soil === "black") crop = "Cotton or Soybean";
+      else if (soil === "alluvial") crop = "Sugarcane or Paddy";
+      else if (soil === "red") crop = "Groundnut or Pulses";
+      else if (soil === "silty") crop = "Vegetables or Wheat";
+      else if (soil === "peaty") crop = "Rice or Vegetables";
+      else if (soil === "chalky") crop = "Barley or Beet";
+      else if (soil === "saline") crop = "Barley or Cotton";
+
+      document.getElementById("result").innerText =
+        "Recommended Crop: " + crop;
+    }
+
+    // Chatbot
+    function toggleChat() {
+      const chat = document.getElementById("chatbot");
+      chat.style.display = chat.style.display === "flex" ? "none" : "flex";
+    }
+
+    function sendMessage() {
+      const input = document.getElementById("chat-input");
+      const msg = input.value.trim();
+      if (!msg) return;
+
+      const chatMessages = document.getElementById("chat-messages");
+      chatMessages.innerHTML += `<div><b>You:</b> ${msg}</div>`;
+
+      let reply = "Sorry, I don’t understand. Try asking about crops or soil.";
+
+      // Soil type responses
+      const responses = {
+        sandy: "Sandy soil is light and drains quickly. Best for Millets, Groundnut, and Watermelon.",
+        clay: "Clay soil holds water well. Rice and Sugarcane grow best here.",
+        loamy: "Loamy soil is fertile and well-balanced. Wheat, Maize, and Pulses thrive here.",
+        silty: "Silty soil is smooth and fertile. Good for Vegetables and Wheat.",
+        peaty: "Peaty soil is rich in organic matter. Best for Rice and Vegetables.",
+        chalky: "Chalky soil is alkaline. Barley, Beet, and Spinach grow here.",
+        saline: "Saline soil supports crops like Cotton and Barley.",
+        red: "Red soil is rich in iron. Groundnut, Pulses, and Castor are suitable.",
+        black: "Black soil retains moisture. Cotton, Soybean, and Jowar grow here.",
+        alluvial: "Alluvial soil is very fertile. Rice, Wheat, and Sugarcane thrive here."
+      };
+
+      for (let key in responses) {
+        if (msg.toLowerCase().includes(key)) {
+          reply = responses[key];
+          break;
+        }
+      }
+
+      if (msg.toLowerCase().includes("crop")) {
+        reply = "Crops depend on soil, water, rainfall, and climate. Try selecting values above for recommendations.";
+      }
+
+      chatMessages.innerHTML += `<div><b>Bot:</b> ${reply}</div>`;
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+      input.value = "";
+    }
+  </script>
+</body>
+</html>
