@@ -1,0 +1,26 @@
+# Dependencies and builds
+node_modules/
+dist/
+
+# Local databases (contain real user data)
+backend/data/*.db
+backend/data/*.db-shm
+backend/data/*.db-wal
+
+# Environment files — never commit real credentials
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

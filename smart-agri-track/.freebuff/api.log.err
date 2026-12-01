@@ -1,0 +1,4 @@
+[config] JWT_SECRET is missing or too short; using an insecure development secret. Set JWT_SECRET in backend/.env.
+[config] PORT="0" is not a usable port; the API will listen on 5000 instead.
+(node:20220) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

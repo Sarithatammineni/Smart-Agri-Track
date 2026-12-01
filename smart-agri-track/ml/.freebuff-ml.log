@@ -1,0 +1,8 @@
+INFO:     127.0.0.1:54076 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56708 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63740 - "GET /model-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63740 - "GET /model-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64930 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51815 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58843 - "GET /model-info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58843 - "GET /model-info HTTP/1.1" 200 OK

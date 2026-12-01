@@ -1,0 +1,27 @@
+
+> smart-agri-track-frontend@2.0.0 dev
+> vite
+
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m1022[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+[2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[2m6:48:52 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/context/AuthContext.jsx, /src/pages/Admin.jsx, /src/pages/Signup.jsx, /src/pages/ForgotPassword.jsx, /src/components/ChatBot.jsx, /src/pages/Orders.jsx, /src/pages/Landing.jsx, /src/pages/Login.jsx, /src/pages/Dashboard.jsx, /src/pages/Marketplace.jsx, /src/pages/ResetPassword.jsx, /src/pages/ProductDetail.jsx, /src/pages/Market.jsx, /src/pages/CropGuide.jsx, /src/pages/Profile.jsx, /src/context/CartContext.jsx, /src/pages/OrderDetail.jsx, /src/pages/Weather.jsx, /src/pages/Cart.jsx, /src/pages/SoilAnalysis.jsx[22m
+[2m6:49:05 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Weather.jsx[22m
+[2m6:49:40 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Dashboard.jsx[22m
+[2m6:49:53 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Landing.jsx[22m
+[2m7:00:57 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Landing.jsx[22m
+[2m7:01:13 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Weather.jsx[22m
+[2m9:48:05 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/context/AuthContext.jsx, /src/pages/Admin.jsx, /src/pages/Signup.jsx, /src/pages/ForgotPassword.jsx, /src/components/ChatBot.jsx, /src/pages/Orders.jsx, /src/pages/Landing.jsx, /src/pages/Login.jsx, /src/pages/Dashboard.jsx, /src/pages/Marketplace.jsx, /src/pages/ResetPassword.jsx, /src/pages/ProductDetail.jsx, /src/pages/Market.jsx, /src/pages/CropGuide.jsx, /src/pages/Profile.jsx, /src/context/CartContext.jsx, /src/pages/OrderDetail.jsx, /src/pages/Weather.jsx, /src/pages/Cart.jsx, /src/pages/SoilAnalysis.jsx[22m
+[2m9:48:05 pm[22m [36m[1m[vite][22m[39m [33mhmr invalidate [39m[2m/src/context/AuthContext.jsx[22m Could not Fast Refresh ("useAuth" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+[2m9:48:05 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/components/Layout.jsx, /src/pages/Signup.jsx, /src/components/ProtectedRoute.jsx, /src/pages/Landing.jsx, /src/pages/Login.jsx, /src/pages/Dashboard.jsx, /src/pages/Marketplace.jsx, /src/pages/ProductDetail.jsx, /src/pages/Profile.jsx, /src/context/CartContext.jsx, /src/pages/OrderDetail.jsx, /src/pages/Weather.jsx, /src/pages/Cart.jsx[22m
+[2m9:48:05 pm[22m [36m[1m[vite][22m[39m [33mhmr invalidate [39m[2m/src/context/CartContext.jsx[22m Could not Fast Refresh ("useCart" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+[2m9:48:05 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/components/Layout.jsx, /src/pages/Dashboard.jsx, /src/pages/Marketplace.jsx, /src/pages/ProductDetail.jsx, /src/pages/OrderDetail.jsx, /src/pages/Cart.jsx[22m
+[2m9:48:20 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/OrderDetail.jsx, /src/pages/Cart.jsx[22m
+[2m9:49:00 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Cart.jsx[22m
+[2m9:49:12 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Cart.jsx[22m
+[2m9:49:24 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/OrderDetail.jsx[22m
+[2m9:50:00 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m10:00:06 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Cart.jsx[22m
+[2m10:03:25 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/OrderDetail.jsx[22m
